@@ -1,5 +1,3 @@
-### Known Issues with jActiveModules
-
 The following are known issues with the current release of jActiveModules.
 
 #### Search may not include all nodes within specified depth
