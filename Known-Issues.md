@@ -6,4 +6,4 @@ To score an anchor node as the possible root of a cluster, jActiveModules collec
  
 The actual set of nodes considered is node-order dependent within the Cytoscape data model, and cannot be influenced by the user. In this way, cluster identification may be suboptimal.
 
-![](doc/images/Issue1.png)
+![](https://raw.githubusercontent.com/idekerlab/jActiveModules/master/doc/images/Issue1.png)
