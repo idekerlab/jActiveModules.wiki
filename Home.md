@@ -2,11 +2,11 @@ jActiveModules is a plugin that searches a molecular interaction network to find
 
 Such expression-activated subnetworks have also been called 'network hotspots'.  
 
-For more about jActiveModules, refer to the [http://www.ncbi.nlm.nih.gov/pubmed/12169552  paper] 
+For more about jActiveModules, refer to the [paper](http://www.ncbi.nlm.nih.gov/pubmed/12169552)
 describing the algorithm.
 
-For Help, refer to https://github.com/idekerlab/jActiveModules/wiki/Help
+For Help, refer to [Help](#Help)
 
-For Tips & Tricks, refer to [https://github.com/idekerlab/jActiveModules/wiki/Tips-and-Tricks].
+For Tips & Tricks, refer to [Tips & Tricks](Tips-and-Tricks).
 
-For Known Issues, refer to [https://github.com/idekerlab/jActiveModules/wiki/Known-Issues].
+For Known Issues, refer to [Known Issues](Known-Issues).
