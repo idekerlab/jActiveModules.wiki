@@ -5,8 +5,8 @@ Such expression-activated subnetworks have also been called 'network hotspots'.
 For more about jActiveModules, refer to the [paper](http://www.ncbi.nlm.nih.gov/pubmed/12169552)
 describing the algorithm.
 
-For Help, refer to [[Help]]
+For Help, refer to [[Help]].
 
-For Tips & Tricks, refer to [[Tips-and-Tricks]].
+For Tips & Tricks, refer to [[Tips and Tricks]].
 
-For Known Issues, refer to [[Known-Issues]].
+For Known Issues, refer to [[Known Issues]].
