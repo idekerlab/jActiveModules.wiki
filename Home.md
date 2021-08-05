@@ -5,7 +5,6 @@ Such expression-activated subnetworks have also been called 'network hotspots'.
 For more about jActiveModules, refer to the [paper](http://www.ncbi.nlm.nih.gov/pubmed/12169552)
 describing the algorithm.
 
-For a tutorial, refer to [[http://opentutorials.cgl.ucsf.edu/index.php/Tutorial:JActiveModules_3]].
 
 For Help, refer to [[Help]].
 
